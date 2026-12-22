@@ -1,0 +1,30 @@
+[
+    {
+        "nombre": "Tomillo",
+        "precio": 9500.0,
+        "stock": 15,
+        "categoria": "Hierbas",
+        "proveedor": "Distribuidora Sur"
+    },
+    {
+        "nombre": "Bicarbonato",
+        "precio": 3800.0,
+        "stock": 12,
+        "categoria": "Especias",
+        "proveedor": "Fanny"
+    },
+    {
+        "nombre": "Cebolla",
+        "precio": 13000.0,
+        "stock": 9,
+        "categoria": "Especias",
+        "proveedor": "Fanny"
+    },
+    {
+        "nombre": "Pimienta",
+        "precio": 39000.0,
+        "stock": 3,
+        "categoria": "Especias",
+        "proveedor": "Fanny"
+    }
+]

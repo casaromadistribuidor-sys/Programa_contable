@@ -1,0 +1,110 @@
+[
+    {
+        "producto": "Bicarbonato",
+        "precio_unitario": 3800.0,
+        "cantidad": 3,
+        "subtotal": 11400.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 11400.0,
+        "iva": 2394.0,
+        "total": 13794.0,
+        "numero": 1
+    },
+    {
+        "producto": "Bicarbonato",
+        "precio_unitario": 3800.0,
+        "cantidad": 3,
+        "subtotal": 11400.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 11400.0,
+        "iva": 2394.0,
+        "total": 13794.0,
+        "numero": 2
+    },
+    {
+        "producto": "Bicarbonato",
+        "precio_unitario": 3800.0,
+        "cantidad": 2,
+        "subtotal": 7600.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 7600.0,
+        "iva": 1596.0,
+        "total": 9196.0,
+        "numero": 3
+    },
+    {
+        "producto": "Cebolla",
+        "precio_unitario": 13000.0,
+        "cantidad": 3,
+        "subtotal": 39000.0,
+        "descuento_porcentaje": 10,
+        "monto_descuento": 3900.0,
+        "subtotal_con_descuento": 35100.0,
+        "iva": 7371.0,
+        "total": 42471.0,
+        "numero": 4
+    },
+    {
+        "producto": "Cebolla",
+        "precio_unitario": 13000.0,
+        "cantidad": 2,
+        "subtotal": 26000.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 26000.0,
+        "iva": 5460.0,
+        "total": 31460.0,
+        "numero": 5
+    },
+    {
+        "producto": "Bicarbonato",
+        "precio_unitario": 3800.0,
+        "cantidad": 6,
+        "subtotal": 22800.0,
+        "descuento_porcentaje": 10.0,
+        "monto_descuento": 2280.0,
+        "subtotal_con_descuento": 20520.0,
+        "iva": 4309.2,
+        "total": 24829.2,
+        "numero": 6
+    },
+    {
+        "producto": "Cebolla",
+        "precio_unitario": 13000.0,
+        "cantidad": 2,
+        "subtotal": 26000.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 26000.0,
+        "iva": 5460.0,
+        "total": 31460.0,
+        "numero": 7
+    },
+    {
+        "producto": "Pimienta",
+        "precio_unitario": 39000.0,
+        "cantidad": 2,
+        "subtotal": 78000.0,
+        "descuento_porcentaje": 0,
+        "monto_descuento": 0.0,
+        "subtotal_con_descuento": 78000.0,
+        "iva": 16380.0,
+        "total": 94380.0,
+        "numero": 8
+    },
+    {
+        "producto": "Tomillo",
+        "precio_unitario": 9500.0,
+        "cantidad": 5,
+        "subtotal": 47500.0,
+        "descuento_porcentaje": 2.0,
+        "monto_descuento": 950.0,
+        "subtotal_con_descuento": 46550.0,
+        "iva": 9775.5,
+        "total": 56325.5,
+        "numero": 9
+    }
+]

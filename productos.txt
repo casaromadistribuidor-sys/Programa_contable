@@ -1,0 +1,3 @@
+Oregano escamas,18500.0,3
+Ajo polvo,11000.0,10
+Bicarbonato,3800.0,30
